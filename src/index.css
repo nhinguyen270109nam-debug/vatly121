@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+    @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100;
+  }
+
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+  }
+}
+
+.katex-display {
+  @apply my-3 overflow-x-auto overflow-y-hidden py-1;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
